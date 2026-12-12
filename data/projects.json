@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "brewbuddy-ai-assistant",
+    "title": "BrewBuddy AI Assistant",
+    "tagline": "RAG customer-support chatbot that answers only from a product catalog.",
+    "description": "A support bot for a fictional coffee-gear store. It retrieves catalog entries, answers with sources, and refuses off-topic or unsafe questions before any AI call.",
+    "tags": ["AI", "Backend"],
+    "stack": ["Python", "FastAPI", "ChromaDB", "OpenAI API", "JavaScript", "Docker", "Render"],
+    "highlights": [
+      "Grounded answers with a Sources line; says \"I couldn't find that\" instead of guessing.",
+      "Guardrails block off-topic questions, prompt injection and overlong input.",
+      "Two interchangeable retrievers (keyword and ChromaDB embeddings) plus a no-API-key demo mode."
+    ],
+    "metrics": [{"label": "Retrievers", "value": "2"}, {"label": "Deploy", "value": "Docker + Render"}],
+    "links": {"demo": "https://brewbuddy-ai-assistant.onrender.com", "github": "https://github.com/ajcj7/brewbuddy-ai-assistant"},
+    "accent": "#f59e0b",
+    "charts": []
+  },
+  {
+    "slug": "churn-revenue-insights",
+    "title": "Churn & Revenue Insights",
+    "tagline": "Clean data, find why customers leave, predict who is next, ask in plain English.",
+    "description": "End-to-end analytics on messy e-commerce data: cleaning into SQLite, SQL KPIs, a leakage-free 90-day churn model and a Streamlit dashboard with plain-English-to-SQL. Data is synthetic.",
+    "tags": ["Data", "AI"],
+    "stack": ["Python", "SQL", "SQLite", "pandas", "scikit-learn", "Streamlit", "pytest"],
+    "highlights": [
+      "Cleaned 33,867 order rows: 663 duplicates removed, 4,299 values imputed, 542 outliers capped.",
+      "Logistic regression vs gradient boosting tied at AUC 0.941; riskiest 10% churn 3.3x the average.",
+      "Ask-your-data converts questions to SQL with no LLM, behind read-only SQL guardrails; 117 tests."
+    ],
+    "metrics": [{"label": "AUC", "value": "0.941"}, {"label": "Tests", "value": "117"}, {"label": "Eval accuracy", "value": "90%"}],
+    "links": {"demo": "https://churn-insights-esalkgupjjlbppcjnw2bar.streamlit.app/", "github": "https://github.com/ajcj7/churn-insights"},
+    "accent": "#38bdf8",
+    "charts": [
+      {"title": "90-day churn by city (%)", "items": [
+        {"label": "Lucknow", "value": 43.9}, {"label": "Jaipur", "value": 42.6}, {"label": "Kolkata", "value": 41.1},
+        {"label": "Bengaluru", "value": 25.3}, {"label": "Pune", "value": 23.1}]},
+      {"title": "Churn by acquisition channel (%)", "items": [
+        {"label": "Paid Ads", "value": 38.5}, {"label": "Organic", "value": 24.0}, {"label": "Referral", "value": 23.8}]}
+    ]
+  }
+]

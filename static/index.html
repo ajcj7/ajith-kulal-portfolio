@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ajith Kulal | AI, Data & Backend Portfolio</title>
+  <meta name="description" content="Portfolio of Ajith Kulal: AI/ML, data analytics and backend projects with live demos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="progress"></div>
+  <canvas id="bg"></canvas>
+  <header class="nav">
+    <a href="#top" class="logo" id="logo">AK</a>
+    <nav>
+      <a href="#projects">Projects</a><a href="#insights">Insights</a><a href="#skills">Skills</a>
+      <a href="#journey">Journey</a><a href="#contact">Contact</a>
+      <button id="theme" aria-label="Toggle theme">◐</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="badge" id="available"></p>
+      <h1 id="headline"></h1>
+      <p class="roles">I am a <span id="typed"></span><i class="caret"></i></p>
+      <p class="lead" id="summary"></p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn" id="resume" href="#" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section id="projects"><h2>Projects</h2><div class="filters" id="filters"></div><div class="grid" id="project-grid"></div></section>
+    <section id="insights"><h2>Insights from the data</h2><p class="sub">Charts are generated from the numbers in <code>data/projects.json</code>.</p><div class="charts" id="charts"></div></section>
+    <section id="skills"><h2>Tech stack</h2><div class="skills" id="skill-list"></div></section>
+    <section id="journey"><h2>Journey</h2><div class="timeline" id="timeline"></div></section>
+    <section id="contact"><h2>Let's build something</h2><p class="sub">Open to AI/ML, FDE, backend and data analytics internships.</p><div class="cta" id="contact-links"></div></section>
+  </main>
+  <footer>Built with FastAPI and vanilla JavaScript.</footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

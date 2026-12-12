@@ -1,0 +1,31 @@
+{
+  "name": "Ajith Kulal",
+  "roles": ["AI / ML Intern", "Forward Deployed Engineer", "Backend Developer", "Data Analyst", "Software Engineer"],
+  "headline": "I build and ship end-to-end data and AI products.",
+  "summary": "Electronics & Communication Engineering graduate from Bengaluru. I turn messy data and business questions into tested, documented and deployed products: SQL analysis, FastAPI services, RAG assistants and live dashboards. Available for a 6-month internship (Feb to Aug 2027).",
+  "location": "Bengaluru, India",
+  "available": "Open to Work",
+  "email": "ajithkulal24x@gmail.com",
+  "linkedin": "https://linkedin.com/in/ajith369",
+  "github": "https://github.com/ajcj7",
+  "resume": "",
+  "stats": [
+    {"value": 2, "suffix": "", "label": "Live deployed projects"},
+    {"value": 117, "suffix": "", "label": "Automated tests (churn project)"},
+    {"value": 0.941, "suffix": "", "label": "Churn model AUC", "decimals": 3},
+    {"value": 27, "suffix": "", "label": "SQL templates in Ask-your-data"}
+  ],
+  "skills": {
+    "Languages": ["Python", "SQL", "Java", "JavaScript", "HTML5", "CSS3"],
+    "AI / ML": ["LLMs", "RAG", "OpenAI API", "Embeddings", "ChromaDB", "scikit-learn", "Gradient Boosting", "TF-IDF"],
+    "Data & Analytics": ["pandas", "SQLite", "MySQL", "Window functions", "Cohorts & RFM", "Streamlit"],
+    "Backend & Deployment": ["FastAPI", "REST APIs", "Spring Boot", "Docker", "Render", "Git & GitHub", "pytest"]
+  },
+  "experience": [
+    {"title": "Full Stack Java Developer", "place": "Dhee Coding Lab, Bengaluru", "period": "02/2025 - 05/2025",
+     "points": ["Built web apps with Java, Spring Boot and MVC, integrating RESTful APIs with responsive front ends.", "Used MySQL, Git/GitHub and code reviews, and maintained technical documentation."]}
+  ],
+  "education": [
+    {"title": "B.E., Electronics & Communication", "place": "Dr. Ambedkar Institute of Technology", "period": "2021 - 2025", "note": "CGPA 7.4/10"}
+  ]
+}
